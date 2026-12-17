@@ -8,6 +8,9 @@ import { themeVars, THEMES } from './theme'
 
 const at = (i: number) => ({ '--i': i }) as CSSProperties
 
+/** Profil GitHub de l'auteur. */
+const AUTHOR_URL = 'https://github.com/Lisox400'
+
 const STEPS = [
   {
     title: 'Demande ton export',
@@ -58,6 +61,9 @@ export function Home({
         <p className="masthead__brand">
           <span className="masthead__dot" aria-hidden="true" />
           Wrapped<span className="masthead__slash">/</span>TikTok
+          <a className="masthead__by" href={AUTHOR_URL}>
+            by Lisox
+          </a>
         </p>
         <p className="masthead__meta">Projet indépendant · non affilié à TikTok</p>
       </header>
@@ -166,6 +172,9 @@ export function Home({
       </main>
 
       <footer className="footer">
+        <p className="footer__by">
+          Conçu et développé <a href={AUTHOR_URL}>by Lisox</a>.
+        </p>
         <p>
           Projet open source, sous licence MIT.
           {repoUrl && (
