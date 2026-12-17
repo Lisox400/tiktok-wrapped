@@ -1,0 +1,178 @@
+{
+  "Activity": {
+    "Favorite Effects": {
+      "FavoriteEffectsList": [
+        { "Date": "2022-03-01 10:00:00", "EffectLink": "https://example.invalid/effect/1" }
+      ]
+    },
+    "Favorite Hashtags": { "FavoriteHashtagList": null },
+    "Favorite Videos": {
+      "FavoriteVideoList": [
+        {
+          "Date": "2022-02-10 20:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000101/"
+        },
+        {
+          "Date": "2022-05-11 20:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000102/"
+        }
+      ]
+    },
+    "Follower List": {
+      "FansList": [{ "Date": "2022-04-01 12:00:00", "UserName": "fan_fictif_1" }]
+    },
+    "Following List": {
+      "Following": [
+        { "Date": "2022-01-15 12:00:00", "UserName": "createur_fictif_a" },
+        { "Date": "2022-06-15 12:00:00", "UserName": "createur_fictif_b" },
+        { "Date": "2021-12-30 12:00:00", "UserName": "createur_fictif_c" }
+      ]
+    },
+    "Like List": {
+      "ItemFavoriteList": [
+        {
+          "Date": "2022-12-24 21:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000203/"
+        },
+        {
+          "Date": "2022-01-02 09:30:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000201/"
+        },
+        {
+          "Date": "2022-07-14 22:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000202/"
+        }
+      ]
+    },
+    "Login History": {
+      "LoginHistoryList": [
+        { "Date": "2022-01-01 08:00:00", "IP": "0.0.0.0", "DeviceModel": "fictif" }
+      ]
+    },
+    "Search History": {
+      "SearchList": [
+        { "Date": "2022-03-01 18:00:00", "SearchTerm": "Recette Crêpes" },
+        { "Date": "2022-03-02 18:00:00", "SearchTerm": "recette crepes" },
+        { "Date": "2022-03-03 18:00:00", "SearchTerm": "  recette   crêpes " },
+        { "Date": "2022-03-04 18:00:00", "SearchTerm": "chat drôle" },
+        { "Date": "2022-03-05 18:00:00", "SearchTerm": "#chat drôle" },
+        { "Date": "2022-03-06 18:00:00", "SearchTerm": "lofi" }
+      ]
+    },
+    "Share History": {
+      "ShareHistoryList": [
+        {
+          "Date": "2022-04-01 19:00:00",
+          "SharedContent": "video",
+          "Link": "https://www.tiktokv.com/share/video/7000000000000000301/",
+          "Method": "chat_merge"
+        },
+        {
+          "Date": "2022-04-02 19:00:00",
+          "SharedContent": "video",
+          "Link": "https://www.tiktokv.com/share/video/7000000000000000302/",
+          "Method": "chat_merge"
+        },
+        {
+          "Date": "2022-04-03 19:00:00",
+          "SharedContent": "video",
+          "Link": "https://www.tiktokv.com/share/video/7000000000000000303/",
+          "Method": "whatsapp"
+        }
+      ]
+    },
+    "Video Browsing History": {
+      "VideoList": [
+        {
+          "Date": "2022-03-14 23:30:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000001/"
+        },
+        {
+          "Date": "2022-03-14 23:31:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000002/"
+        },
+        {
+          "Date": "2022-03-14 23:33:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000003/"
+        },
+        {
+          "Date": "2022-03-14 23:45:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000004/"
+        },
+        {
+          "Date": "2022-03-15 18:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000005/"
+        },
+        {
+          "Date": "2022-03-16 18:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000006/"
+        },
+        {
+          "Date": "2022-03-18 18:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000007/"
+        },
+        {
+          "Date": "2021-11-02 18:00:00",
+          "VideoLink": "https://www.tiktokv.com/share/video/7000000000000000008/"
+        }
+      ]
+    }
+  },
+  "Comment": {
+    "Comments": {
+      "CommentsList": [
+        { "Date": "2022-05-05 20:00:00", "Comment": "commentaire fictif" },
+        { "Date": "2022-05-06 20:00:00", "Comment": "autre commentaire fictif" }
+      ]
+    }
+  },
+  "Direct Messages": {
+    "Chat History": {
+      "ChatHistory": {
+        "Chat History with ami_fictif_un:": [
+          { "Date": "2022-06-01 20:00:00", "From": "utilisateur_test", "Content": "salut" },
+          {
+            "Date": "2022-06-01 20:01:00",
+            "From": "utilisateur_test",
+            "Content": "https://www.tiktokv.com/share/video/7000000000000000401/"
+          },
+          { "Date": "2022-06-01 20:02:00", "From": "ami_fictif_un", "Content": "mdr" },
+          { "Date": "2022-06-01 20:03:00", "From": "utilisateur_test", "Content": "ça va ?" }
+        ],
+        "Chat History with likewatcher_fictif:": [
+          {
+            "Date": "2022-06-02 20:00:00",
+            "From": "utilisateur_test",
+            "Content": "https://vm.tiktok.com/ZMfictif1/"
+          },
+          {
+            "Date": "2022-06-02 20:01:00",
+            "From": "utilisateur_test",
+            "Content": "https://vm.tiktok.com/ZMfictif2/"
+          },
+          {
+            "Date": "2022-06-02 20:02:00",
+            "From": "likewatcher_fictif",
+            "Content": "https://vm.tiktok.com/ZMfictif3/"
+          }
+        ]
+      }
+    }
+  },
+  "Profile": {
+    "Profile Information": {
+      "ProfileMap": { "userName": "utilisateur_test", "bioDescription": "Compte fictif de test" }
+    }
+  },
+  "Video": {
+    "Videos": {
+      "VideoList": [
+        {
+          "Date": "2022-08-08 12:00:00",
+          "Link": "https://www.tiktokv.com/share/video/7000000000000000901/",
+          "Likes": "3"
+        }
+      ]
+    }
+  }
+}

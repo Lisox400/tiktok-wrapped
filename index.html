@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- CSP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Wrapped TikTok — ton année de scroll, imprimée</title>
+    <meta
+      name="description"
+      content="Ton récap annuel TikTok façon Wrapped, calculé à 100 % dans ton navigateur à partir de ton export de données. Rien n'est envoyé nulle part. Projet open source, non affilié à TikTok."
+    />
+    <meta name="theme-color" content="#f4efe6" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Wrapped TikTok — ton année de scroll, imprimée" />
+    <meta
+      property="og:description"
+      content="Vidéos vues, heures de scroll, recherches, personnalité TikTok… Ton récap de l'année, calculé dans ton navigateur. Tes données ne quittent jamais ton téléphone."
+    />
+    <meta property="og:url" content="%SITE_URL%" />
+    <meta property="og:image" content="%SITE_URL%og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Affiche colorée façon risographie : « Ton année de scroll, imprimée. »"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <noscript>
+      <p>Ce site calcule ton récap dans ton navigateur : il a besoin de JavaScript.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

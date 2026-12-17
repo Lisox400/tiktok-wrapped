@@ -1,0 +1,92 @@
+{
+  "Profile And Settings": {
+    "Profile Info": {
+      "ProfileMap": { "userName": "Test.Recent", "displayName": "Personne Fictive" }
+    }
+  },
+  "Your Activity": {
+    "Watch History": {
+      "VideoList": [
+        {
+          "date": "2025-12-31 23:10:00",
+          "link": "https://www.tiktokv.com/share/video/7400000000000000003/"
+        },
+        {
+          "date": "2025-06-30 22:00:00",
+          "link": "https://www.tiktokv.com/share/video/7400000000000000002/"
+        },
+        {
+          "date": "2025-06-30 22:02:00",
+          "link": "https://www.tiktokv.com/share/video/7400000000000000001/"
+        },
+        {
+          "date": "2024-12-31 22:59:00",
+          "link": "https://www.tiktokv.com/share/video/7400000000000000000/"
+        }
+      ]
+    },
+    "Like List": {
+      "ItemFavoriteList": [
+        {
+          "date": "2025-02-01 10:00:00",
+          "link": "https://www.tiktokv.com/share/video/7400000000000000101/"
+        }
+      ]
+    },
+    "Favorite Videos": { "FavoriteVideoList": [] },
+    "Reposts": {
+      "RepostList": [
+        {
+          "Date": "2025-08-01 12:00:00",
+          "Link": "https://www.tiktokv.com/share/video/7400000000000000201/"
+        },
+        {
+          "Date": "2025-08-02 12:00:00",
+          "Link": "https://www.tiktokv.com/share/video/7400000000000000202/"
+        }
+      ]
+    },
+    "Searches": {
+      "SearchList": [{ "Date": "2025-03-01 12:00:00", "SearchTerm": "voyage japon" }]
+    },
+    "Following": {
+      "Following": [{ "Date": "2025-01-10 12:00:00", "UserName": "createur_fictif_z" }]
+    },
+    "Follower": { "FansList": [{ "Date": "2025-01-11 12:00:00", "UserName": "fan_fictif_z" }] }
+  },
+  "Comment": {
+    "Comments": {
+      "CommentsList": [
+        { "date": "2025-02-01 10:00:00", "comment": "commentaire fictif A", "likes": "12" },
+        { "date": "2025-03-01 10:00:00", "comment": "commentaire fictif B", "likes": "1 204" },
+        { "date": "2025-04-01 10:00:00", "comment": "commentaire fictif C", "likes": "0" },
+        { "date": "2025-05-01 10:00:00", "comment": "commentaire fictif D", "likes": "87" }
+      ]
+    }
+  },
+  "Tiktok Live": {
+    "Watch Live History": {
+      "WatchLiveMap": {
+        "123": {
+          "WatchTime": "2025-04-01 20:00:00",
+          "Comments": [{ "CommentTime": "2025-04-01 20:01:00", "CommentContent": "fictif" }]
+        }
+      }
+    },
+    "Go Live History": { "GoLiveList": [{ "Date": "2025-04-02 20:00:00" }] }
+  },
+  "Direct Message": {
+    "Direct Messages": {
+      "ChatHistory": {
+        "Chat History with ami.recent:": [
+          {
+            "Date": "2025-05-01 18:00:00",
+            "From": "test.recent",
+            "Content": "https://www.tiktok.com/@fictif/video/7400000000000000500"
+          },
+          { "Date": "2025-05-01 18:05:00", "From": "ami.recent", "Content": "trop drôle" }
+        ]
+      }
+    }
+  }
+}
